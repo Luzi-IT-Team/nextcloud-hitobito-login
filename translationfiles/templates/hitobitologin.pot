@@ -132,6 +132,9 @@ msgstr ""
 msgid "Automatically remove groups from user"
 msgstr ""
 
+msgid "Only remove groups that a mapping assigns"
+msgstr ""
+
 #. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:257
 #: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:244
 msgid "Block users without a mapped group/role match"

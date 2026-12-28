@@ -252,6 +252,12 @@ onMounted(() => {
 			</NcCheckboxRadioSwitch>
 			<NcCheckboxRadioSwitch
 				v-model="generalSettings.options"
+				value="prune_mapped_groups_only"
+				name="generalSettings">
+				{{ t(myAppName, 'Only remove groups that a mapping assigns') }}
+			</NcCheckboxRadioSwitch>
+			<NcCheckboxRadioSwitch
+				v-model="generalSettings.options"
 				value="block_unmapped"
 				name="generalSettings">
 				{{ t(myAppName, 'Block users without a mapped group/role match') }}

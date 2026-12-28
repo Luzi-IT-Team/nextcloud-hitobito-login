@@ -28,6 +28,8 @@ Before being able to configure and use this app a OAuth token for it has to be g
 The general settings section of the configuration consists of the following fields:
 - Checkbox: `Automatically remove groups from user`
     - If this checkbox is set the user will lose all nextcloud groups that are not associated to him by a group mapping upon login.
+- Checkbox: `Only remove groups that a mapping assigns`
+    - Together with `Automatically remove groups from user`: the user only loses groups that some group or event mapping hands out. Groups an admin assigned by hand (e.g. for a treasurer) stay.
 - Checkbox: `Block users without a mapped group/role match`
     - If this checkbox is set users which do not have a group associated by a group mapping will not be able to login.
 - Checkbox: `Search for existing users by email`

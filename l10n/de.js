@@ -22,6 +22,7 @@ OC.L10N.register(
     "General" : "Allgemein",
     "General options regarding the login with hitobito" : "Allgemeine Optionen für die Anmeldung bei hitobito",
     "Automatically remove groups from user" : "Automatisch Gruppen von Benutzern entfernen",
+    "Only remove groups that a mapping assigns" : "Nur Gruppen entfernen, die eine Zuordnung vergibt",
     "Block users without a mapped group/role match" : "Sperren von Benutzern ohne zugeordnete Gruppen/Rollenübereinstimmung",
     "Search for existing users by email" : "Suche nach bestehenden Benutzern per E-Mail",
     "Enable event mapping (needs event_participations scope)" : "Anlasszuordnung aktivieren (benötigt event_participations scope)",

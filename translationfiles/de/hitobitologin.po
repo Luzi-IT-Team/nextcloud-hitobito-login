@@ -134,6 +134,9 @@ msgstr "Allgemeine Optionen für die Anmeldung bei hitobito"
 msgid "Automatically remove groups from user"
 msgstr "Automatisch Gruppen von Benutzern entfernen"
 
+msgid "Only remove groups that a mapping assigns"
+msgstr "Nur Gruppen entfernen, die eine Zuordnung vergibt"
+
 #. TRANSLATORS ces\private\phpstorm\nextcloud-hitobito-login/src/components/AdminSettings.vue:257
 #: C:\dev\workspaces\private\phpstorm\nextcloud-hitobito-login/specialVueFakeDummyForL10nScript.js:244
 msgid "Block users without a mapped group/role match"

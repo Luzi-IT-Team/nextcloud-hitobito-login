@@ -16,6 +16,7 @@ class SettingsService {
 	public const GENERAL_LOGIN_BUTTON_TEXT = 'login_button_text';
 
 	public const GENERAL_OPTION_PRUNE_GROUPS = 'prune_groups';
+	public const GENERAL_OPTION_PRUNE_MAPPED_GROUPS_ONLY = 'prune_mapped_groups_only';
 	public const GENERAL_OPTION_BLOCK_UNMAPPED = 'block_unmapped';
 	public const GENERAL_OPTION_EMAIL_LOOKUP = 'email_lookup';
 	public const GENERAL_OPTION_ENABLE_EVENT_MAPPING = 'enable_event_mapping';
@@ -23,6 +24,7 @@ class SettingsService {
 
 	public const KNOWN_GENERAL_OPTIONS = [
 		self::GENERAL_OPTION_PRUNE_GROUPS,
+		self::GENERAL_OPTION_PRUNE_MAPPED_GROUPS_ONLY,
 		self::GENERAL_OPTION_BLOCK_UNMAPPED,
 		self::GENERAL_OPTION_EMAIL_LOOKUP,
 		self::GENERAL_OPTION_ENABLE_EVENT_MAPPING,

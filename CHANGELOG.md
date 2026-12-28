@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - The style of the login button can now be customised with presets (CeviDB, MiData) or custom colors, padding and an icon
+- New option "Only remove groups that a mapping assigns": with group removal on, groups assigned by hand are kept
 
 ## [1.2.3] - 2026-11-05
 

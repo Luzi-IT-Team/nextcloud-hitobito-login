@@ -214,6 +214,18 @@ class ProvisioningService {
 		return array_unique($mappedGroups);
 	}
 
+	/** Every Nextcloud group that some group or event mapping hands out. */
+	private function getAllMappingTargets(): array {
+		$targets = [];
+		foreach (['group_mappings', 'event_mappings'] as $key) {
+			foreach ($this->appConfig->getValueArray(Application::APP_ID, $key) as $mapping) {
+				$targets = array_merge($targets, $mapping['targets'] ?? []);
+			}
+		}
+
+		return array_unique($targets);
+	}
+
 	public function getMappedGroupsFromEventRoleMap(array $eventRoleMap): array {
 		$eventMappings = $this->appConfig->getValueArray(Application::APP_ID, 'event_mappings');
 		$mappedGroups = [];
@@ -285,6 +297,10 @@ class ProvisioningService {
 
 		$newGroups = array_diff($mappedGroupIDs, $currentGroupIDs);
 		$removedGroups = array_diff($currentGroupIDs, $mappedGroupIDs);
+		if ($this->settingsService->hasGeneralOption(SettingsService::GENERAL_OPTION_PRUNE_MAPPED_GROUPS_ONLY)) {
+			// Leave groups alone that no mapping hands out, e.g. ones an admin assigned by hand
+			$removedGroups = array_intersect($removedGroups, $this->getAllMappingTargets());
+		}
 
 		foreach ($newGroups as $newGroupID) {
 			$this->addUserToGroup($user, $newGroupID);
